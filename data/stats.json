@@ -1,6 +1,6 @@
 {
   "login": "harshit-vashisht",
-  "updated_at": "2026-12-31T11:18:09Z",
+  "updated_at": "2027-01-01T11:29:40Z",
   "public_repos": 7,
   "stars": 0,
   "followers": 0,
@@ -10,10 +10,6 @@
   "deletions": 40,
   "active_days": 4,
   "activity": [
-    {
-      "month": "2026-01",
-      "commits": 0
-    },
     {
       "month": "2026-02",
       "commits": 0
@@ -56,6 +52,10 @@
     },
     {
       "month": "2026-12",
+      "commits": 0
+    },
+    {
+      "month": "2027-01",
       "commits": 0
     }
   ],
